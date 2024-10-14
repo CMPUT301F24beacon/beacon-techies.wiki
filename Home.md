@@ -10,5 +10,7 @@
 
 ## Project part 2 deliverables 
 * product backlog 
+* https://github.com/orgs/CMPUT301F24beacon/projects/6
+
 
 
