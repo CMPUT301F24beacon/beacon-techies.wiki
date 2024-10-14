@@ -10,6 +10,7 @@
 
 ## Project part 2 deliverables 
 * [Product Backlog](https://github.com/orgs/CMPUT301F24beacon/projects/6)
+* [Object Oriented Analysis](https://github.com/CMPUT301F24beacon/beacon-techies/wiki/Object-Oriented-Analysis(-CRC-Cards))
 
 
 
