@@ -9,7 +9,7 @@
 * Shaaf Babar (SAB-10)
 
 ## Project part 2 deliverables 
-* product backlog 
+#  product backlog 
 * https://github.com/orgs/CMPUT301F24beacon/projects/6
 
 
