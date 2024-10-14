@@ -1,9 +1,9 @@
 # **Welcome to the beacon-techies wiki!**
 
 ## Team Members 
-Krishnav Arora (krishnav-arora)
-Syed Shahmeer Rahman (Adreet21)
-Sadman Sami (S-a-m-i-O)
-Samia Rahman (samia225)
-Zahid Hasan (zahid2011)
-Shaaf Babar (SAB-10)
+* Krishnav Arora (krishnav-arora)
+* Syed Shahmeer Rahman (Adreet21)
+* Sadman Sami (S-a-m-i-O)
+* Samia Rahman (samia225)
+* Zahid Hasan (zahid2011)
+* Shaaf Babar (SAB-10)
