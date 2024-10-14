@@ -7,3 +7,6 @@
 * Samia Rahman (samia225)
 * Zahid Hasan (zahid2011)
 * Shaaf Babar (SAB-10)
+
+## Project part 2 deliverables 
+
