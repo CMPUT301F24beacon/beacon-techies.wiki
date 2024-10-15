@@ -1,4 +1,7 @@
 # PDF 
 
 ``
-[CRC-main.drawio.pdf](https://github.com/user-attachments/files/17374271/CRC-main.drawio.pdf)
+
+[CRC Cards](https://github.com/user-attachments/files/17374382/CRC-Page-1.drawio.8.pdf)
+
+``
