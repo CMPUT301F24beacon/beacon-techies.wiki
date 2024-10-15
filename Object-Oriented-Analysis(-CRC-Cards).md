@@ -4,15 +4,8 @@
 # CRC Cards
 
 ### ImageUploader
-**Responsibilities**:
-- Remove and add images by request of the administrator.
-- Update the event images.
-- Make sure that the images are with their proper event.
-
-**Collaborators**:
-- Organizer
-- Administrator
-- Event
-
----
-
+| **Responsibilities**                                             | **Collaborators**                   |
+|------------------------------------------------------------------|-------------------------------------|
+| - Remove and add images by request of the administrator.         | Organizer                           |
+| - Update the event images.                                       | Administrator                       |
+| - Make sure that the images are with their proper event.         | Event                               |
