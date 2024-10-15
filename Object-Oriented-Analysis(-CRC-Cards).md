@@ -1,5 +1,5 @@
-# PDF file for the CRC cards
-[CRC Cards](https://github.com/user-attachments/files/17374382/CRC-Page-1.drawio.8.pdf)
+# PDF file for CRC cards
+[CRC cards](https://github.com/user-attachments/files/17374817/CRC-PageMain.drawio.pdf)
 
 # CRC Cards
 
@@ -9,3 +9,101 @@
 | - Remove and add images by request of the administrator.         | Organizer                           |
 | - Update the event images.                                       | Administrator                       |
 | - Make sure that the images are with their proper event.         | Event                               |
+
+### Organizer
+| **Responsibilities**                                             | **Collaborators**                   |
+|------------------------------------------------------------------|-------------------------------------|
+| - Will create new events and execute them.                       | Event                               |
+| - Will generate the QR code for the events.                      | Lottery System                      |
+| - Create and upload new posters for the event.                   | Notification                        |
+| - View all the entrants and manage their entry.                  | Waiting List                        |
+| - Send their notification to the selected entrants.              | QR Code Scanner                     |
+
+### Profile
+| **Responsibilities**                                             | **Collaborators**                   |
+|------------------------------------------------------------------|-------------------------------------|
+| - Store and manage user information (name, email, picture, preferences). | Entrant                             |
+| - Authenticate user.                                             | Notification                        |
+| - Edit user profile (delete option, inappropriate images).       | Event                               |
+| - Personal user settings management.                             | Firebase                            |
+|                                                                  | Administrator                       |
+
+### Administrator
+| **Responsibilities**                                             | **Collaborators**                   |
+|------------------------------------------------------------------|-------------------------------------|
+| - Remove inappropriate images or profile picture.                | Organizer                           |
+| - Check images, events, and profiles.                            | Event                               |
+| - Monitor every user activity.                                   | Entrant                             |
+| - Keep all the app policies intact.                              | ImageUploader                       |
+|                                                                  | QR Code Scanner                     |
+
+### Entrant
+| **Responsibilities**                                             | **Collaborators**                   |
+|------------------------------------------------------------------|-------------------------------------|
+| - Personal information (name, email, phone number).              | Event                               |
+| - Join the waiting list by registering.                          | Lottery System                      |
+| - Accept and decline events.                                     | Notification                        |
+| - Edit personal information.                                     | Profile                             |
+| - Notifications about all the events.                            | QR Code Scanner                     |
+
+### Notification
+| **Responsibilities**                                             | **Collaborators**                   |
+|------------------------------------------------------------------|-------------------------------------|
+| - Manage all types of notifications (email, SMS).                | Entrant                             |
+| - Send and receive notifications.                                | Profile                             |
+| - Manage user notification preferences.                          | Event                               |
+|                                                                  | Firebase                            |
+|                                                                  | Organizer                           |
+
+### Firebase
+| **Responsibilities**                                             | **Collaborators**                   |
+|------------------------------------------------------------------|-------------------------------------|
+| - Store and manage data (event info, details, pictures).          | Notification                        |
+| - Manage authentication process and authorization for events.    | Entrant                             |
+| - Provide live updates.                                           | Profile                             |
+| - Sync data across devices (live updates).                       | Event                               |
+| - Manage database usage for different app processes (entrant info, event info). |                                    |
+
+### Event
+| **Responsibilities**                                             | **Collaborators**                   |
+|------------------------------------------------------------------|-------------------------------------|
+| - Keeping a track of event details (time, date, location, event description). | Waiting List                        |
+| - Keeping a track of space available and the waitlist.           | QR Code                             |
+| - Provides entrants the details of the lottery to get a chance for attending the event. | Notification                        |
+|                                                                  | Lottery System                      |
+|                                                                  | Firebase                            |
+|                                                                  | Entrant                             |
+
+### Lottery
+
+| **Responsibilities**                                             | **Collaborators**                   |
+|------------------------------------------------------------------|-------------------------------------|
+| - Selecting entrants randomly from the waiting list.               | Event                               |
+| - Notifying selected entrants.                                   | Waiting List                        |
+| - Handles participants' ability to accept and reject an invitation. | Notification                        |
+|                                                                  | Firebase                            |
+|                                                                  | Entrant                             |
+
+### WaitingList
+| **Responsibilities**                                             | **Collaborators**                   |
+|------------------------------------------------------------------|-------------------------------------|
+| - Keeps track of entrants interested in the event.                 | Event                               |
+| - Tracks the available space left at an event.                   | Entrant                             |
+| - Helps the lottery system to pick winners randomly.             | Lottery System                      |
+|                                                                  | Notification                        |
+|                                                                  | QR Code                             |
+
+### QRcode
+| **Responsibilities**                                             | **Collaborators**                   |
+|------------------------------------------------------------------|-------------------------------------|
+| - Adds interested entrants to the waiting list.                    | Waiting List                        |
+| - Provides people with the event description and details.        | Entrant                             |
+| - Generates the QR code for an event.                            | Organizer                           |
+|                                                                  | Firebase                            |
+|                                                                  | Event                               |
+
+
+
+
+
+
