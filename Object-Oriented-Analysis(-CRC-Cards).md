@@ -15,9 +15,11 @@
 |------------------------------------------------------------------|-------------------------------------|
 | - Will create new events and execute them.                       | Event                               |
 | - Will generate the QR code for the events.                      | Lottery System                      |
-| - Create and upload new posters for the event.                   | Notification                        |
+| - Create and upload new posters for the event.                   | Notification Activity               |
+| - can view the ongoing events and the past events.               | EventDetailsActivity                |
 | - View all the entrants and manage their entry.                  | Waiting List                        |
-| - Send their notification to the selected entrants.              | QR Code Scanner                     |
+| - Send their notification to all the entrants in waiting list.   | QR Code Scanner                     |
+| - create or manage facility.                                     | ManagerFacilityActivity             |
 
 ### Profile
 | **Responsibilities**                                             | **Collaborators**                   |
