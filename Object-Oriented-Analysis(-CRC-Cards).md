@@ -42,8 +42,8 @@
 ### Entrant
 | **Responsibilities**                                             | **Collaborators**                   |
 |------------------------------------------------------------------|-------------------------------------|
-| - Personal information (name, email, phone number).              | Event                               |
-| - Join the waiting list by registering.                          | Lottery System                      |
+| - Manage Personal Information: Enter and update personal info (name, email, phone number) for event participation.             | Event                               |
+| - Waiting List Interaction: Join or leave the waiting list for specific events.                          | Lottery System                      |
 | - Accept and decline events.                                     | Notification                        |
 | - Edit personal information.                                     | Profile                             |
 | - Notifications about all the events.                            | QR Code Scanner                     |
