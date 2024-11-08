@@ -24,11 +24,11 @@
 ### Profile
 | **Responsibilities**                                             | **Collaborators**                   |
 |------------------------------------------------------------------|-------------------------------------|
-| - Store and manage user information (name, email, picture, preferences). | Entrant                             |
+| - Store and manage user information (name, email, picture, preferences). | Entrant                     |
 | - Authenticate user.                                             | Notification                        |
 | - Edit user profile (delete option, inappropriate images).       | Event                               |
 | - Personal user settings management.                             | Firebase                            |
-|                                                                  | Administrator                       |
+| - adds password to the for the login                             |  Administrator                      |
 
 ### Administrator
 | **Responsibilities**                                             | **Collaborators**                   |
@@ -51,20 +51,23 @@
 ### Notification
 | **Responsibilities**                                             | **Collaborators**                   |
 |------------------------------------------------------------------|-------------------------------------|
-| - Manage all types of notifications (email, SMS).                | Entrant                             |
-| - Send and receive notifications.                                | Profile                             |
-| - Manage user notification preferences.                          | Event                               |
-|                                                                  | Firebase                            |
-|                                                                  | Organizer                           |
+| - Manage all types of notifications (SMS).                       | Entrant                             |
+| - Send and receive notifications.                                | WaitingListActivity                 |
+| - Manage user notification preferences.                          | EventDetailsActivity                |
+| - sends notification to the waiting list entrants                | Firebase                            |
+|                                                                  | NotificationsActivity               |
 
 ### Firebase
 | **Responsibilities**                                             | **Collaborators**                   |
 |------------------------------------------------------------------|-------------------------------------|
-| - Store and manage data (event info, details, pictures).          | Notification                        |
-| - Manage authentication process and authorization for events.    | Entrant                             |
-| - Provide live updates.                                           | Profile                             |
-| - Sync data across devices (live updates).                       | Event                               |
-| - Manage database usage for different app processes (entrant info, event info). |                                    |
+| - Store and manage data (event info, details, pictures).         | NotificationActivity                |
+| - Manage authentication process and authorization for events.    | EventsListActivity                  |
+| - Provide live updates.                                          | EditProfile                         |
+| - Sync data across devices (live updates).                       | EventDetailsActivity                |
+| - Manage database usage for different app processes (entrant info, event info). |                      |
+| - stores location information and the notification messages.     | WaitingListActivity                 |
+| -                                                                | LoginActivity                       |
+| -                                                                | OngoingEventsActivity
 
 ### Event
 | **Responsibilities**                                             | **Collaborators**                   |
