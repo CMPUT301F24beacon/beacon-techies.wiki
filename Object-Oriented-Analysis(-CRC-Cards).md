@@ -42,12 +42,17 @@
 ### Entrant
 | **Responsibilities**                                             | **Collaborators**                   |
 |------------------------------------------------------------------|-------------------------------------|
-| - Manage Personal Information: Enter and update personal info (name, email, phone number) for event participation.             | Event                               |
-| - Waiting List Interaction: Join or leave the waiting list for specific events.                          | Lottery System                      |
+| - Manage Personal Information: Enter and update personal info 
+ (name, email, phone number) for event participation.              | Event                               |
+| - Waiting List Interaction: Join or leave the waiting list for  
+ specific events.                                                  | Lottery System                      |
 | - Accept and decline events.                                     | Notification                        |
-|Profile Customization: Upload or remove profile picture for personalization; deterministic generation if none is uploaded.                                    | Profile                             |
-Receive notifications on selection and Opt out of notifications from organizers or admins. | Notification
-Event Registration via QR Code: Scan QR codes to view event details or join the waiting list directly.                   | QR Code Scanner                     |
+| - Profile Customization: Upload or remove profile picture for personalization; 
+ deterministic generation if none is uploaded.                     | Profile                             |
+| - Receive notifications on selection and Opt out of notifications from 
+ organizers or admins.                                             | Notification
+| - Event Registration via QR Code: Scan QR codes to view event 
+  details or join the waiting list directly.                       | QR Code Scanner                     |
 
 ### Notification
 | **Responsibilities**                                             | **Collaborators**                   |
@@ -73,7 +78,7 @@ Event Registration via QR Code: Scan QR codes to view event details or join the 
 ### Event
 | **Responsibilities**                                             | **Collaborators**                   |
 |------------------------------------------------------------------|-------------------------------------|
-| - Keeping a track of event details (time, date, location, event description). | Waiting List                        |
+| - Keeping a track of event details (time, date, location, event description).| Waiting List            |
 | - Keeping a track of space available and the waitlist.           | QR Code                             |
 | - Provides entrants the details of the lottery to get a chance for attending the event. | Notification                        |
 |                                                                  | Lottery System                      |
@@ -84,25 +89,26 @@ Event Registration via QR Code: Scan QR codes to view event details or join the 
 
 | **Responsibilities**                                             | **Collaborators**                   |
 |------------------------------------------------------------------|-------------------------------------|
-| - Selecting entrants randomly from the waiting list.               | Event                               |
+| - Selecting entrants randomly from the waiting list.             | Event                               |
 | - Notifying selected entrants.                                   | Waiting List                        |
-| - Handles participants' ability to accept and reject an invitation. | Notification                        |
+| - Handles participants' ability to accept and reject an invitation. | Notification                     |
 |                                                                  | Firebase                            |
 |                                                                  | Entrant                             |
 
 ### WaitingList
 | **Responsibilities**                                             | **Collaborators**                   |
 |------------------------------------------------------------------|-------------------------------------|
-| - Keeps track of entrants interested in the event.                 | Event                               |
+| - Keeps track of entrants interested in the event.               | EventDetailsActivity                |
 | - Tracks the available space left at an event.                   | Entrant                             |
-| - Helps the lottery system to pick winners randomly.             | Lottery System                      |
-|                                                                  | Notification                        |
+| - updates the waiting list in the database                       | Lottery System                      |
+|                                                                  | NotificationActivity                |
 |                                                                  | QR Code                             |
+| -                                                                | firebase                            |
 
 ### QRcode
 | **Responsibilities**                                             | **Collaborators**                   |
 |------------------------------------------------------------------|-------------------------------------|
-| - Adds interested entrants to the waiting list.                    | Waiting List                        |
+| - Adds interested entrants to the waiting list.                  | Waiting List                        |
 | - Provides people with the event description and details.        | Entrant                             |
 | - Generates the QR code for an event.                            | Organizer                           |
 |                                                                  | Firebase                            |
