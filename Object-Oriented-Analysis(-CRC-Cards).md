@@ -213,6 +213,14 @@
 |                                                                  | Event                               |
 
 
+### User
+| **Responsibilities**                                             | **Collaborators**                   |
+|------------------------------------------------------------------|-------------------------------------|
+| - Store and manage user information (e.g., email, username, password, role). | Profile, Firebase                  |
+| - Authenticate user credentials for login and access control.    | LoginActivity, Firebase             |
+| - Manage user-specific settings and preferences.                 | SettingsActivity, Profile           |
+| - Track user activities and manage profile edits.                | ProfileEditingActivity, DashboardActivity |
+| - Manage permissions and roles for access to different app features. | OrganizerDashboardActivity, AdminUserDetailsActivity |
 
 
 
