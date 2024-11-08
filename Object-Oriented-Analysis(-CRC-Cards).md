@@ -28,14 +28,6 @@
 | - Integrate with Firebase authentication..                   |     SignupActivity                                |
 
 
-# CRC Cards
-
-### ImageUploader
-| **Responsibilities**                                             | **Collaborators**                   |
-|------------------------------------------------------------------|-------------------------------------|
-| - Remove and add images by request of the administrator.         | Organizer                           |
-| - Update the event images.                                       | Administrator                       |
-| - Make sure that the images are with their proper event.         | Event                               |
 
 ### Organizer
 
@@ -84,11 +76,11 @@
 ##Event
 |**Responsibilities**                                              | **Collaborators**                   |
 |------------------------------------------------------------------|-------------------------------------|
-| - get the events                                                 |                                     | 
-| - set the events date and time 
-| - set the event description                                      |                      
+| - get the events                                                 | qr code scanner                     | 
+| - set the events date and time                                   | EventDetailsActivity.               |
+| - set the event description                                      | EventManagementActivity             |                     
 | - sets the event price snd capacity
-| - gets and set the event date and time 
+| - gets and set the event date and time                           | WaitingListActivity                 |
 
 
 
