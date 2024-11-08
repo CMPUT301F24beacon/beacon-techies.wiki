@@ -105,28 +105,24 @@
 | - adds password to the for the login                             |  Administrator                      |
 
 ### Administrator
-| **Responsibilities**                                             | **Collaborators**                   |
-|------------------------------------------------------------------|-------------------------------------|
-| - Remove inappropriate images or profile picture.                | Organizer                           |
-| - Check images, events, and profiles.                            | Event                               |
-| - Monitor every user activity.                                   | Entrant                             |
-| - Keep all the app policies intact.                              | ImageUploader                       |
-|                                                                  | QR Code Scanner                     |
 
-### Entrant
+## AdminUserDetailsActivity
 | **Responsibilities**                                             | **Collaborators**                   |
 |------------------------------------------------------------------|-------------------------------------|
-| - Manage Personal Information: Enter and update personal info 
- (name, email, phone number) for event participation.              | Event                               |
-| - Waiting List Interaction: Join or leave the waiting list for  
- specific events.                                                  | Lottery System                      |
-| - Accept and decline events.                                     | Notification                        |
-| - Profile Customization: Upload or remove profile picture for personalization; 
- deterministic generation if none is uploaded.                     | Profile                             |
-| - Receive notifications on selection and Opt out of notifications from 
- organizers or admins.                                             | Notification
-| - Event Registration via QR Code: Scan QR codes to view event 
-  details or join the waiting list directly.                       | QR Code Scanner                     |
+| - Remove inappropriate images or profile picture.                |   User                              |
+| - Check images, events, and profiles.                            |                                     |
+| - Monitor every user activity.                                   |                                     |
+| - Keep all the app policies intact.                              |                                     | 
+|                                                                  |                                     |
+
+## AdminProfileManagement
+| **Responsibilities**                                             | **Collaborators**                   |
+|------------------------------------------------------------------|-------------------------------------|
+| - load user                                                      |   User                              |
+| - saves user to the firestore                                    |   appcompatActivity                 |
+| -                                                                | AdminUserAdapter                    |
+
+
 
 ### Notification
 | **Responsibilities**                                             | **Collaborators**                   |
