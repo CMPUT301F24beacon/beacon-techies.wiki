@@ -28,6 +28,15 @@
 | - Integrate with Firebase authentication..                   |     SignupActivity                                |
 
 
+# CRC Cards
+
+### ImageUploader
+| **Responsibilities**                                             | **Collaborators**                   |
+|------------------------------------------------------------------|-------------------------------------|
+| - Remove and add images by request of the administrator.         | Organizer                           |
+| - Update the event images.                                       | Administrator                       |
+| - Make sure that the images are with their proper event.         | Event                               |
+
 ### Organizer
 
 ##OrganizerDashboardActivity
@@ -44,11 +53,56 @@
 |------------------------------------------------------------------|-------------------------------------|
 | - Will create new events                                         |                                     |
 | - Will generate a new QR code                                    |                                     |
-| - will switch geolocation              
-                                       
-                     
-                                             
+| - will switch geolocation 
+| - name and time of the event                                     |                                     |
 
+##OngoingEventsActivity
+|**Responsibilities**                                              | **Collaborators**                   |
+|------------------------------------------------------------------|-------------------------------------|
+| - can see the details of past events                             | EventAdapter                        |
+| - can see total no. the ongoing items                            | OrganizerDashboardActivity          |
+| - search bar to go to that event                                 |                                     |
+
+
+##ManageFacilityActivity
+|**Responsibilities**                                              | **Collaborators**                   |
+|------------------------------------------------------------------|-------------------------------------|
+| - switches geolocation                                           |                                     |
+| - connects to firebase                                           |                                     |
+|                                                                  |                                     |
+
+
+##EventDetailsActivity
+|**Responsibilities**                                              | **Collaborators**                   |
+|------------------------------------------------------------------|-------------------------------------|
+| - switches geolocation                                           |  event                              |
+| - has an image for the event                                     |  QRcodeScanner                      |
+| - update the max waiting list                                    |  EventManagementActivity            |
+| - fetch the event details                                        |                                     |
+
+
+##Event
+|**Responsibilities**                                              | **Collaborators**                   |
+|------------------------------------------------------------------|-------------------------------------|
+| - get the events                                                 |                                     | 
+| - set the events date and time 
+| - set the event description                                      |                      
+| - sets the event price snd capacity
+| - gets and set the event date and time 
+
+
+
+
+
+
+##PastEventsActivity
+|**Responsibilities**                                              | **Collaborators**                   |
+|------------------------------------------------------------------|-------------------------------------|
+|helps me look at the past events                                  |                                     |
+
+
+
+  
 ### Profile
 | **Responsibilities**                                             | **Collaborators**                   |
 |------------------------------------------------------------------|-------------------------------------|
