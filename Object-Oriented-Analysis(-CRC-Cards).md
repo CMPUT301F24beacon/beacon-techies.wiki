@@ -46,7 +46,7 @@
 | - Waiting List Interaction: Join or leave the waiting list for specific events.                          | Lottery System                      |
 | - Accept and decline events.                                     | Notification                        |
 |Profile Customization: Upload or remove profile picture for personalization; deterministic generation if none is uploaded.                                    | Profile                             |
-|Notifications:
+|Notifications:                       | Notification
 Receive notifications on selection (win or lose) in the lottery.
 Opt out of notifications from organizers or admins.
 Event Registration via QR Code: Scan QR codes to view event details or join the waiting list directly.                   | QR Code Scanner                     |
