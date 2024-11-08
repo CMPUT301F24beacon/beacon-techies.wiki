@@ -43,8 +43,8 @@
 ##CreateEventActivity
 |**Responsibilities**                                              | **Collaborators**                   |
 |------------------------------------------------------------------|-------------------------------------|
-| - Will create new events                                         |                                     |
-| - Will generate a new QR code                                    |                                     |
+| - Will create new events                                         | OrganizerDashboardActivity          |
+| - Will generate a new QR code                                    | QrCodeScanner                       |
 | - will switch geolocation 
 | - name and time of the event                                     |                                     |
 
