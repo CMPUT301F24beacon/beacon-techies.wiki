@@ -20,6 +20,12 @@
 | - Start sessions and handle unsuccessful attempts..                      |         UserProfileSettingsActivity                            |
 | - Integrate with Firebase authentication..                   |     SignupActivity                                |
 
+##SignupActivity
+| **Responsibilities**                                             | **Collaborators**                   |
+|------------------------------------------------------------------|-------------------------------------|
+| - Handle user authenticating.                       | userProfileActivity                |
+| - Start sessions and handle unsuccessful attempts..                      |         UserProfileSettingsActivity                            |
+| - Integrate with Firebase authentication..                   |     SignupActivity                                |
 
 
 ### Organizer
