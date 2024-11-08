@@ -13,19 +13,35 @@
 
 ### Entrant
 
+### Entrant
+
+##DashboardActivity
+| **Responsibilities**                                             | **Collaborators**                   |
+|------------------------------------------------------------------|-------------------------------------|
+| - Provides access to Entrant-specific features (e.g., waiting list, profile, notifications)                | WaitingListActivity|
+| - Allows navigation to Event List, Profile Edit, and Notifications sections.                  |         EventListActivity, EditProfileActivity|
+| - Handles Logout                  |     SignupActivity                                |
+
 ##LoginActivity
 | **Responsibilities**                                             | **Collaborators**                   |
 |------------------------------------------------------------------|-------------------------------------|
-| - Handle user authenticating.                       | userProfileActivity                |
-| - Start sessions and handle unsuccessful attempts..                      |         UserProfileSettingsActivity                            |
-| - Integrate with Firebase authentication..                   |     SignupActivity                                |
+| - Handle user authenticating.                       | Firebase|
+| - Redirects to entrant or organizer dashboard                     |         DashboardActivity, OrganizerDashboardActivity                           |
 
-##SignupActivity
+##EventListActivity
 | **Responsibilities**                                             | **Collaborators**                   |
 |------------------------------------------------------------------|-------------------------------------|
-| - Handle user authenticating.                       | userProfileActivity                |
-| - Start sessions and handle unsuccessful attempts..                      |         UserProfileSettingsActivity                            |
-| - Integrate with Firebase authentication..                   |     SignupActivity                                |
+| - Shows a list of available events for entrants to see                | EventAdapter|
+| - Allows Entrants to search or filter for events                  |         EventListActivity, EditProfileActivity|
+| - Navigation to event details                 |     EventDetailsActivity|
+
+
+##WaitingListActivity
+| **Responsibilities**                                             | **Collaborators**                   |
+|------------------------------------------------------------------|-------------------------------------|
+| - Allows entrant to join the waiting list for an event.                | Firebase|
+| - Allows Entrants to search or filter for events                  |         WaitingListAdapter|
+
 
 
 
