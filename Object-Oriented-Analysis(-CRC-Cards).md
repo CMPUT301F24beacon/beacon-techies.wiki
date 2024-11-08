@@ -11,15 +11,25 @@
 | - Make sure that the images are with their proper event.         | Event                               |
 
 ### Organizer
+
+##OrganizerDashboardActivity
 | **Responsibilities**                                             | **Collaborators**                   |
 |------------------------------------------------------------------|-------------------------------------|
-| - Will create new events and execute them.                       | Event                               |
-| - Will generate the QR code for the events.                      | Lottery System                      |
-| - Create and upload new posters for the event.                   | Notification Activity               |
-| - can view the ongoing events and the past events.               | EventDetailsActivity                |
-| - View all the entrants and manage their entry.                  | Waiting List                        |
-| - Send their notification to all the entrants in waiting list.   | QR Code Scanner                     |
-| - create or manage facility.                                     | ManagerFacilityActivity             |
+| - Will create new events and execute them.                       | ongoingEventActivity                |
+| - Will generate the QR code for the events.                      |                                     |
+| - Create and upload new posters for the event.                   |                                     |
+| - can view the ongoing events and the past events.               | EventManagementActivity             | 
+
+
+##CreateEventActivity
+|**Responsibilities**                                              | **Collaborators**                   |
+|------------------------------------------------------------------|-------------------------------------|
+| - Will create new events                                         |                                     |
+| - Will generate a new QR code                                    |                                     |
+| - will switch geolocation              
+                                       
+                     
+                                             
 
 ### Profile
 | **Responsibilities**                                             | **Collaborators**                   |
