@@ -10,6 +10,18 @@
 | - Update the event images.                                       | Administrator                       |
 | - Make sure that the images are with their proper event.         | Event                               |
 
+
+### Entrant
+
+##LoginActivity
+| **Responsibilities**                                             | **Collaborators**                   |
+|------------------------------------------------------------------|-------------------------------------|
+| - Handle user authenticating.                       | userProfileActivity                |
+| - Start sessions and handle unsuccessful attempts..                      |         UserProfileSettingsActivity                            |
+| - Integrate with Firebase authentication..                   |     SignupActivity                                |
+
+
+
 ### Organizer
 
 ##OrganizerDashboardActivity
