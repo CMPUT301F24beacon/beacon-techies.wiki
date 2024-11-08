@@ -43,6 +43,18 @@
 | - Allows Entrants to search or filter for events                  |         WaitingListAdapter|
 
 
+##QRCodeActivity
+| **Responsibilities**                                             | **Collaborators**                   |
+|------------------------------------------------------------------|-------------------------------------|
+| - Generates and displays QR code for event entry.            | QRCodeWriter|
+| - Verifies QR code authenticity for event participation and saves.                  |         Firebase|
+
+
+##Logout
+| **Responsibilities**                                             | **Collaborators**                   |
+|------------------------------------------------------------------|-------------------------------------|
+| - Redirects to login screen            | LoginActivity|
+
 
 
 ### Organizer
