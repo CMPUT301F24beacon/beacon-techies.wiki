@@ -29,9 +29,11 @@
 * Contributed to Entrant User Stories
 * Contributed to Admin User Stories
 
-## Zahid Hasan (zahid2001)
-* Contributed to Entrant User Stories
-* Contributed to Admin User Stories
+## Zahid Hasan (zahid2001) (Planned to finish US 03.01.01, US 03.04.01, US 03.02.01, US 03.05.01 by Nov 6th)
+* Connected the app to Firebase
+* Made the login XML and functionality
+* Contributed to Entrant User Stories 
+* Contributed to Admin User Stories, completed on Nov 7 (US 03.01.01, US 03.04.01, US 03.02.01, US 03.05.01)
 
 ## Samia Rahman (samia225)
 * Contributed to updating CRC Cards
@@ -60,15 +62,18 @@
 ## Sadman Sami (S-a-m-i-0)
 * Contributed to Entrant User Stories
 * Contributed to Admin User Stories
-* Contributed to Entrant Unit Tests
+* Contributed to Entrant UI Tests
 * Contributed to Admin Unit Tests
 * Helped everyone with errors and managing conflicts
 
-## Zahid Hasan (zahid2001)
-* Contributed to Entrant User Stories
-* Contributed to Admin User Stories
-* Contributed to Entrant Unit Tests
-* Contributed to Admin Unit Tests
+## Zahid Hasan (zahid2001) (Planned to finish US 03.07.01, US 03.06.01, US 03.03.01 US 01.01.02, US 01.07.01 by Nov 29)
+* Made a New Updated Dashboard
+* Contributed to Entrant User Stories completed on Nov 29 and Nov 30 (US 01.01.02, US 01.07.01)
+* Contributed to Admin User Stories completed on Nov 29 (US 03.07.01, US 03.06.01, US 03.03.01) 
+* Wrote JavDocs for all the admin classes
+* Worked on Entrant Unit Tests
+* Worked on Admin Unit Tests
+* Worked on the Admin UI test 
 * Helped everyone with errors and managing conflicts
 
 ## Samia Rahman (samia225)
