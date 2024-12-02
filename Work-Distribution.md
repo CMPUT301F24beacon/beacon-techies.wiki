@@ -21,6 +21,7 @@
 # Part 3
 
 ## Syed Shahmeer Rahman (Adreet21)
+* Planned and finished user stories [US 01.04.01, US 01.04.02, US 01.04.03] finished by November 6th
 * Contributed to Entrant User Stories
 * Contributed to Admin User Stories
 * Planned, designed, and created UML for the app till part 3
@@ -52,6 +53,7 @@
 # Part 4
 
 ## Syed Shahmeer Rahman (Adreet21)
+* planned and finished User Stories [US 02.07.02, US 02.06.01, US 02.06.03, US 01.03.03, US 03.03.02, US 03.01.01, US 03.04.01] Finished by December 2nd
 * Contributed to Entrant User Stories
 * Contributed to Admin User Stories
 * Contributed to Organizer User Stories
@@ -59,6 +61,7 @@
 * Planned, designed, and created UML for the app till part 4
 * Contributed to UI design and fixes
 * Created Wiki Work Distribution
+* Helped team members with errors in code
 
 ## Sadman Sami (S-a-m-i-0)(Planned to complete US 01.04.01, US 01.04.02, US 01.04.03, US 01.05.01, US 01.05.02, US 01.05.03 by Nov 30 and US 01.03.01, US 01.03.02 by Nov 27)
 * Contributed to Entrant User Stories, completed on Dec 1 (US 01.04.01, US 01.04.02, US 01.04.03, US 01.05.01, US 01.05.02, US 01.05.03 US 01.03.01)
