@@ -56,6 +56,13 @@
 | - Redirects to login screen            | LoginActivity|
 
 
+### EntrantEventWaitingDetails
+| **Responsibilities**                                             | **Collaborators**                   |
+|------------------------------------------------------------------|-------------------------------------|
+| - Display event details (name, date, capacity, price, description, geolocation).
+        | Event                          |
+| - Provide an option to leave the event waiting list.                                      | Firebase                      |
+| - Fetch waiting list details from Firebase.         | Entrant:                              |
 
 ### Organizer
 
