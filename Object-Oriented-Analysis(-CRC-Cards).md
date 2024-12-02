@@ -153,6 +153,18 @@
 | - Keep all the app policies intact.                              |                                     | 
 |                                                                  |                                     |
 
+## AdminEventDetailsActivity
+| **Responsibilities**                                             | **Collaborators**                   |
+|------------------------------------------------------------------|-------------------------------------|
+| - Display details of a selected event (name, date, capacity,     |                                     |
+| price, description                                               |   RunLotteryActivity                |
+| - Provide an option to delete the event                          |   MainActivity                      |
+| - Retrieve event details via Intent                              |   eventImageUploadActivity          |
+| -  Show a confirmation dialog for deleting an event              |                                     | 
+| - Show feedback to the admin using Toast messages.               |                                     |
+
+
+
 ## AdminProfileManagement
 | **Responsibilities**                                             | **Collaborators**                   |
 |------------------------------------------------------------------|-------------------------------------|
