@@ -164,6 +164,18 @@
 | - Show feedback to the admin using Toast messages.               |                                     |
 
 
+## AdminProfileManagementActivity
+| **Responsibilities**                                             | **Collaborators**                   |
+|------------------------------------------------------------------|-------------------------------------|
+| - Updates the UI dynamically as data is retrieved                |                                     |
+|                                                                  |   AdminUserAdapter                  |
+| - Converts Firestore documents into User objects for display.    |   Firebase                          |
+| - Displays error messages to the user in case of 
+| Firestore query failures.                                        |    AdminUserDetailsActivity         |
+| -                                                                |                                     | 
+| -                                                                |                                     |
+
+
 ## AdminFacilityDetailsActivity
 | **Responsibilities**                                             | **Collaborators**                   |
 |------------------------------------------------------------------|-------------------------------------|
