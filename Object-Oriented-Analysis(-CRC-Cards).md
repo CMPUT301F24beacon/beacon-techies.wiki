@@ -82,7 +82,8 @@
 |------------------------------------------------------------------|-------------------------------------|
 | - can see the details of past events                             | EventAdapter                        |
 | - can see total no. the ongoing items                            | OrganizerDashboardActivity          |
-| - search bar to go to that event                                 |                                     |
+| - search bar to go to that event                                 |  EventsActivity                     |
+| - Navigate to detailed information about a specific event        |                                     |
 
 
 ##ManageFacilityActivity
