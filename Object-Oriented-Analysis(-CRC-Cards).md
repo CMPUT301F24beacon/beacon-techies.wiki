@@ -82,6 +82,15 @@
 
 
 
+## NotificationDetailsActivity
+| **Responsibilities**                                             | **Collaborators**                   |
+|------------------------------------------------------------------|-------------------------------------|
+| - Display notification details(e.g., message, status, event name).         | Firebase                          |
+| - Allow users to accept or reject lottery invitations.                                       | Entrant                       |
+| - Handle retry functionality for non-selected users.         | Event                               |
+| - Delete processed notifications         
+
+
 ### Organizer
 
 ##OrganizerDashboardActivity
