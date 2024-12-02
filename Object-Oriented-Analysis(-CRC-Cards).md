@@ -59,9 +59,10 @@
 ### EntrantEventWaitingDetails
 | **Responsibilities**                                             | **Collaborators**                   |
 |------------------------------------------------------------------|-------------------------------------|
-| - Display event details(name, date, capacity, price, description, geolocation)        | Event                           |
-| - Provide an option to leave the event waiting list                                       | Firebase                       |
-| - Fetch waiting list details from Firebase        | Entrant                               |
+| - Display event details (name, date, capacity, price, description, geolocation).
+        | Event                          |
+| - Provide an option to leave the event waiting list.                                      | Firebase                      |
+| - Fetch waiting list details from Firebase.         | Entrant:                              |
 
 ### Organizer
 
@@ -126,6 +127,16 @@
 | - set the event description                                      | EventManagementActivity             |                     
 | - sets the event price snd capacity
 | - gets and set the event date and time                           | WaitingListActivity                 |
+
+##EventImageUploadActivity
+| **Responsibilities**                                             | **Collaborators**                   |
+|------------------------------------------------------------------|-------------------------------------|
+| - Retrieve and display the current user’s profile image.         | Firebase                            |
+| - Allow users to select an image from the device.                |                                     |
+| - Allow users to remove their profile image from both Firebase 
+|Storage and Firestore..                                           |                                     |
+| - Initialize UI components and manage user interactions.         | EventManagementActivity             | 
+
 
 
 
