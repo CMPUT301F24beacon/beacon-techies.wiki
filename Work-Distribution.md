@@ -80,6 +80,8 @@
 
 ## Samia Rahman (samia225)
 * Contributed to Organizer User Stories
+* Create UI test for Organizer
+* Helped others resolve errors and provided support for Organizer-related issues.
 * Contributed to Organizer Unit Tests
 * Contributed to updating CRC Cards
 
