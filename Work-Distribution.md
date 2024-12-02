@@ -85,6 +85,7 @@
 * Contributed to Organizer Unit Tests
 * Contributed to updating CRC Cards
 * Contributer to user story US 02.06.03, 02.04.02, 02.03.01, 02.04.01, 02.05.02, 02.05.03, 02.06.04, 02.03.01
+* Helped everyone with testing issues and other issues in the code
 
 ## Krishnav Arora (krishnav-arora)
 * Finished Organizer User Stories US 02.07.02,  US 02.07.03  and US US 02.05.01
