@@ -68,6 +68,7 @@
 | - can view the ongoing events and the past events.               | EventManagementActivity             | 
 
 
+
 ##CreateEventActivity
 |**Responsibilities**                                              | **Collaborators**                   |
 |------------------------------------------------------------------|-------------------------------------|
@@ -99,6 +100,15 @@
 | - has an image for the event                                     |  QRcodeScanner                      |
 | - update the max waiting list                                    |  EventManagementActivity            |
 | - fetch the event details                                        |                                     |
+
+##RunLotteryActivity
+| **Responsibilities**                                             | **Collaborators**                   |
+|------------------------------------------------------------------|-------------------------------------|
+| - Fetch event details from Firestore                             | NotificationData                    |
+| - Run the lottery and select participants randomly.              |                                     |
+| - Display and update participants dynamically.                   |                                     |
+| - Draw replacements for declined participants.                   | Firebase                            | 
+
 
 
 ##Event
