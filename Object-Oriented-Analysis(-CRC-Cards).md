@@ -73,6 +73,15 @@
 | - Ensure geolocation compliance when registering through QR codes.         | Entrant                               |
 
 
+### ImageUploader
+| **Responsibilities**                                             | **Collaborators**                   |
+|------------------------------------------------------------------|-------------------------------------|
+| - Remove and add images by request of the administrator.         | Organizer                           |
+| - Update the event images.                                       | Administrator                       |
+| - Make sure that the images are with their proper event.         | Event                               |
+
+
+
 ### Organizer
 
 ##OrganizerDashboardActivity
