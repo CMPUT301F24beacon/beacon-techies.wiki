@@ -38,7 +38,7 @@
 
 ## Samia Rahman (samia225)
 * Contributed to updating CRC Cards
-* Contributed to Organizer User Stories
+* Contributed to Organizer User Stories and fixed most of the issues in the organizer user stories
 
 ## Krishnav Arora (krishnav-arora)
 * updated the CRC Cards for oraganizer and admin
@@ -84,6 +84,7 @@
 * Helped others resolve errors and provided support for Organizer-related issues.
 * Contributed to Organizer Unit Tests
 * Contributed to updating CRC Cards
+* Contributer to user story US 02.06.03, 02.04.02, 02.03.01, 02.04.01, 02.05.02, 02.05.03, 02.06.04, 02.03.01
 
 ## Krishnav Arora (krishnav-arora)
 * Finished Organizer User Stories US 02.07.02,  US 02.07.03  and US US 02.05.01
