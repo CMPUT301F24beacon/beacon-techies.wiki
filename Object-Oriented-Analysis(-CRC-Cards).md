@@ -56,7 +56,7 @@
 | - Redirects to login screen            | LoginActivity|
 
 
-## EntrantEventWaitingDetails
+##EntrantEventWaitingDetails
 | **Responsibilities**                                             | **Collaborators**                   |
 |------------------------------------------------------------------|-------------------------------------|
 | - Display event details (name, date, capacity, price, description, geolocation). | Event                          |
@@ -65,7 +65,7 @@
 
 
 
-## Entrant_qr_code_activity
+##Entrant_qr_code_activity
 | **Responsibilities**                                             | **Collaborators**                   |
 |------------------------------------------------------------------|-------------------------------------|
 | - Display event details using a QR code.         | Event                           |
@@ -73,7 +73,7 @@
 | - Ensure geolocation compliance when registering through QR codes.         | Entrant                               |
 
 
-## EntrantUserWaitingListActivity
+##EntrantUserWaitingListActivity
 | **Responsibilities**                                             | **Collaborators**                   |
 |------------------------------------------------------------------|-------------------------------------|
 | - Fetch and display all waiting list events that the user is part of.         | Organizer                           |
@@ -82,7 +82,7 @@
 
 
 
-## NotificationDetailsActivity
+##NotificationDetailsActivity
 | **Responsibilities**                                             | **Collaborators**                   |
 |------------------------------------------------------------------|-------------------------------------|
 | - Display notification details(e.g., message, status, event name).         | Firebase                          |
