@@ -23,10 +23,11 @@
 ## Syed Shahmeer Rahman (Adreet21)
 * Contributed to Entrant User Stories
 * Contributed to Admin User Stories
-* Planned, designed and created UML for the app till part 3
+* Planned, designed, and created UML for the app till part 3
 
-## Sadman Sami (S-a-m-i-0)
-* Contributed to Entrant User Stories
+## Sadman Sami (S-a-m-i-0) (Planned to finish US 01.01.01, US 01.02.01, US 01.02.02, US 01.06.01 , US 01.06.02, US 01.08.01 by Nov 6th)
+* Made the signup page
+* Contributed to Entrant User Stories (completed - US 01.01.01, US 01.02.01, US 01.02.02, US 01.06.01 , US 01.06.02, US 01.08.01 by Nov 6th)
 * Contributed to Admin User Stories
 
 ## Zahid Hasan (zahid2001) (Planned to finish US 03.01.01, US 03.04.01, US 03.02.01, US 03.05.01 by Nov 6th)
@@ -55,15 +56,16 @@
 * Contributed to Admin User Stories
 * Contributed to Organizer User Stories
 * Contributed to Organizer Unit Tests
-* Planned, designed and created UML for the app till part 4
+* Planned, designed, and created UML for the app till part 4
 * Contributed to UI design and fixes
 * Created Wiki Work Distribution
 
-## Sadman Sami (S-a-m-i-0)
-* Contributed to Entrant User Stories
-* Contributed to Admin User Stories
+## Sadman Sami (S-a-m-i-0)(Planned to complete US 01.04.01, US 01.04.02, US 01.04.03, US 01.05.01, US 01.05.02, US 01.05.03 by Nov 30 and US 01.03.01, US 01.03.02 by Nov 27)
+* Contributed to Entrant User Stories, completed on Dec 1 (US 01.04.01, US 01.04.02, US 01.04.03, US 01.05.01, US 01.05.02, US 01.05.03 US 01.03.01)
+* completed US 01.03.01, US 01.03.02 on Nov 27
+* Worked on the Notification part Of the organizer to have a seamless notification process to entrant
 * Contributed to Entrant UI Tests
-* Contributed to Admin Unit Tests
+* Contributed to Entrant Unit Tests
 * Helped everyone with errors and managing conflicts
 
 ## Zahid Hasan (zahid2001) (Planned to finish US 03.07.01, US 03.06.01, US 03.03.01 US 01.01.02, US 01.07.01 by Nov 29)
