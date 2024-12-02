@@ -56,7 +56,7 @@
 | - Redirects to login screen            | LoginActivity|
 
 
-### EntrantEventWaitingDetails
+## EntrantEventWaitingDetails
 | **Responsibilities**                                             | **Collaborators**                   |
 |------------------------------------------------------------------|-------------------------------------|
 | - Display event details (name, date, capacity, price, description, geolocation). | Event                          |
@@ -65,7 +65,7 @@
 
 
 
-### Entrant_qr_code_activity
+## Entrant_qr_code_activity
 | **Responsibilities**                                             | **Collaborators**                   |
 |------------------------------------------------------------------|-------------------------------------|
 | - Display event details using a QR code.         | Event                           |
@@ -73,12 +73,12 @@
 | - Ensure geolocation compliance when registering through QR codes.         | Entrant                               |
 
 
-### ImageUploader
+## EntrantUserWaitingListActivity
 | **Responsibilities**                                             | **Collaborators**                   |
 |------------------------------------------------------------------|-------------------------------------|
-| - Remove and add images by request of the administrator.         | Organizer                           |
-| - Update the event images.                                       | Administrator                       |
-| - Make sure that the images are with their proper event.         | Event                               |
+| - Fetch and display all waiting list events that the user is part of.         | Organizer                           |
+| - Provide navigation to individual event waiting details.                                      | Administrator                       |
+| - Handle user interactions with waiting lists dynamically.         | Event                               |
 
 
 
