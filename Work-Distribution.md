@@ -86,9 +86,9 @@
 * Contributed to updating CRC Cards
 
 ## Krishnav Arora (krishnav-arora)
-* Contributed to Organizer User Stories
-* Contributed to Organizer Unit Tests
-* Contributed to updating CRC Cards
+* Finished Organizer User Stories US 02.07.02,  US 02.07.03  and US 02.07.01
+* Did Organizer Unit and the UI Tests
+* Updated the crc cards for organizer and admin
 
 ## Shaaf babar (SAB-10)
 * Contributed to Organizer User Stories
