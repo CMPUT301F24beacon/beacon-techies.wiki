@@ -164,6 +164,18 @@
 | - Show feedback to the admin using Toast messages.               |                                     |
 
 
+## AdminFacilityDetailsActivity
+| **Responsibilities**                                             | **Collaborators**                   |
+|------------------------------------------------------------------|-------------------------------------|
+| - Display facility details                                       |                                     |
+|                                                                  |   AdminUserDetailsActivity          |
+| - Handle facility deletion                                       |   MainActivity                      |
+| - Navigate back                                                  |   AdminDashboardActivity            |
+| - Error handling                                                 |                                     | 
+| -                                                                |                                     |
+
+
+
 
 ## AdminProfileManagement
 | **Responsibilities**                                             | **Collaborators**                   |
