@@ -64,6 +64,16 @@
 | - Provide an option to leave the event waiting list.                                      | Firebase                      |
 | - Fetch waiting list details from Firebase.         | Entrant:                              |
 
+
+
+### Entrant_qr_code_activity
+| **Responsibilities**                                             | **Collaborators**                   |
+|------------------------------------------------------------------|-------------------------------------|
+| - Display event details using a QR code.         | Event                           |
+| - Allow users to register via QR code scanning.                                       | Firebase                       |
+| - Ensure geolocation compliance when registering through QR codes.         | Entrant                               |
+
+
 ### Organizer
 
 ##OrganizerDashboardActivity
