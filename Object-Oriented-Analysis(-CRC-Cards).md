@@ -156,6 +156,15 @@
 | - Initialize UI components and manage user interactions.         | EventManagementActivity             | 
 
 
+##NotificationDetailsActivity
+| **Responsibilities**                                             | **Collaborators**                   |
+|------------------------------------------------------------------|-------------------------------------|
+| - show the message and status of the notification.               | Firestore                           |
+| -Handle Accept, Reject, Try Again, and Cancel                    |  RunLotteryActivity                 |
+| actions based on the notification’s status.                      | EventDetailsActivity                |
+| - Remove notifications from the user’s Firestore notifications   |  AdminEventDetailsActivity          |
+| subcollection upon action completion.                            |  AdminFacilityDetailsActivity       |
+|                                                                  |  OngoingEventsActivity              |           
 
 
 
