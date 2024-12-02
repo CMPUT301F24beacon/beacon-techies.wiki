@@ -1,7 +1,6 @@
 # Part 2
 
-## Syed Shahmeer Rahman
-### Adreet21
+## Syed Shahmeer Rahman \n Adreet21
 * Storyboard sequence
 
 ## Sadman Sami
